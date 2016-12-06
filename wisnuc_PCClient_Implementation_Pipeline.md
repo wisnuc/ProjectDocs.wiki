@@ -1,14 +1,27 @@
-### PC Client
-2016.12.06 Pipeline&Issue:
+## PC Client
+2016.12.06 Pipeline&Issue still need to work on...
+### System
+* Disk Management
+* User Management
+* System Setting
+* Logout
+* IP Setting
+* Docker Integration
 
+### File
 * Create Folder（Issue)
 * Modify the file name（Time Issue)
 * BreadcrumbNav
 * Upload & Download Listview
-* Disk Management
-* User Manangement
-* System Setting
-* Logout
-* Docker入口
-* Samba入口
+* Samba Integtion
 * Detail Nav: Detail Inof & Share Info & Comment( Photo )
+
+### Photo
+* Photos
+* Album
+* Share
+
+### Server
+* Comments
+* Avarta
+* IBLT Data Syc
