@@ -14,7 +14,7 @@
 * BreadcrumbNav
 * Upload & Download Listview
 * Samba Integtion
-* Detail Nav: Detail Inof & Share Info & Comment( Photo )
+* Detail Nav: Detail Info & Share Info & Comment( Photo )
 
 ### Photo
 * Photos
