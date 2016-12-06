@@ -21,7 +21,7 @@
 * Album
 * Share
 
-## Server Support
+## Server
 * Comments
 * Avarta
 * IBLT Data Syc
